@@ -8,7 +8,13 @@
 
 **[⬇ Скачать Free для Windows](https://github.com/GrabberTG/telegram-grabber-bot/releases/latest/download/MyGrab_Free_Windows.zip)** · **[MyGrab Premium от 490 ₽/мес](https://t.me/mygrab_premium_bot)** · **[Канал проекта](https://t.me/mygrab_tg)**
 
-![MyGrab — автопостинг в Telegram, репосты, фильтры и модерация в Premium](assets/mygrab-premium.png)
+![MyGrab — автопересылка постов между Telegram-каналами](assets/mygrab-readme-banner.png)
+
+## Как выглядит автопересылка
+
+Например, в канале «Вход» появляется пост с фотографией и ссылкой `https://example.com/demo`. В канале «Выход» MyGrab публикует этот пост с тем же фото и заменяет ссылку на `https://t.me/mygrab_tg` по заданному правилу. Если в источнике был альбом, снимки остаются одной публикацией.
+
+**Free** подойдёт для связки «один источник → один получатель». В **Premium** один источник можно связать с несколькими получателями, настроить отдельные правила замены ссылок и подписи для разных каналов. [Посмотреть тарифы Premium](https://t.me/mygrab_premium_bot).
 
 ## Возможности бесплатного бота
 
